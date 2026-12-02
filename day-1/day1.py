@@ -1,0 +1,3 @@
+# url: https://adventofcode.com/2026/day/1
+
+
