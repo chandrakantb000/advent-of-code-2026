@@ -1,5 +1,5 @@
 
-# url: https://adventofcode.com/2026/day/2
+# url: https://adventofcode.com/2026/day/1
 
 # Here we need least common ids so we will tweak the code little bit 
 
